@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-Risk analysis of four bankroll strategies on 2,333 real *value bets* (odds that look higher than they should be). From my Bachelor's Thesis in Statistics. It works like any capital-allocation problem: same opportunities, different sizing rules, very different risk.
+Risk analysis of four bankroll strategies on 2,250 real *value bets* (odds that look higher than they should be). From my Bachelor's Thesis in Statistics. It works like any capital-allocation problem: same opportunities, different sizing rules, very different risk.
 
 ![Bankroll over the historical sequence for each strategy](images/strategies.png)
 
